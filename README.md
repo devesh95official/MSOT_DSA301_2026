@@ -12,7 +12,7 @@ Semester 3 course repository. Mirai School of Technology.
 
 ## Start here
 
-1. Read `DSA301HandBook.pdf` for the topic you are on. One page per board.
+1. Read the [handbook](./Handbook/DSA301_Handbook.pdf) for the topic you are on. One page per board.
 2. Open the matching `.cpp` file in the folder and run it.
 3. Open the `.excalidraw` file in the same folder if you want the board as drawn in class.
 
@@ -24,13 +24,22 @@ Every `.cpp` file is standalone with its own `main()`. Nothing to link, nothing 
 
 ---
 
-## What is in each folder
+## Repository layout
 
 ```
-NN_Topic_Name/
-  01_Something.cpp        runnable, one topic, commented
-  02_Something_Else.cpp
-  Excalidraw/             the class boards, one per .cpp file
+.
+├── 01_Lambdas/ … 28_…/        one folder per chapter (see Course structure)
+│   ├── 01_Something.cpp        runnable, one topic, commented
+│   ├── ClassWork/              problems solved in class (where present)
+│   └── Excalidraw/             the class boards, one per .cpp file
+├── Handbook/                   DSA301_Handbook.pdf, one page per board
+├── Notes/                      written notes and topic PDFs (Trees, Greedy, Graphs, Hashing, Heap, BST)
+├── Visualizations/             interactive HTML animations, open in any browser
+│   ├── Trees/                  start at index.html
+│   └── Graphs/
+└── Practice/
+    ├── Homework.md             homework problems by module
+    └── CSES/                   CSES problem set solutions, several approaches each
 ```
 
 ---
@@ -94,9 +103,9 @@ Same three questions every time: what is the state, what is the transition, what
 
 | Ch | Folder | Topics | Boards |
 |---:|---|---|---:|
-| 17 | [`17_DP_Foundations`](./17_DP_Foundations) | Memoisation vs Tabulation · Coin Change | 2 |
-| 18 | [`18_DP_LIS_LCS`](./18_DP_LIS_LCS) | Longest Increasing Subsequence · Longest Common Subsequence | 2 |
-| 19 | [`19_DP_Grids_Subsets`](./19_DP_Grids_Subsets) | Grid Paths · Subset Sum | 2 |
+| 17 | `17_DP_Foundations` *(coming soon)* | Memoisation vs Tabulation · Coin Change | 2 |
+| 18 | `18_DP_LIS_LCS` *(coming soon)* | Longest Increasing Subsequence · Longest Common Subsequence | 2 |
+| 19 | `19_DP_Grids_Subsets` *(coming soon)* | Grid Paths · Subset Sum | 2 |
 
 ### Module Seven · Dynamic Programming: Advanced and Partition
 
@@ -104,9 +113,9 @@ Knapsack and its relatives, the string tables, and the partition family where th
 
 | Ch | Folder | Topics | Boards |
 |---:|---|---|---:|
-| 20 | [`20_DP_Knapsack`](./20_DP_Knapsack) | 0/1 Knapsack · Unbounded Knapsack & Rod Cutting | 2 |
-| 21 | [`21_DP_Strings`](./21_DP_Strings) | Edit Distance · Shortest Common Supersequence | 2 |
-| 22 | [`22_DP_Partition`](./22_DP_Partition) | Matrix Chain Multiplication · Partition DP | 2 |
+| 20 | `20_DP_Knapsack` *(coming soon)* | 0/1 Knapsack · Unbounded Knapsack & Rod Cutting | 2 |
+| 21 | `21_DP_Strings` *(coming soon)* | Edit Distance · Shortest Common Supersequence | 2 |
+| 22 | `22_DP_Partition` *(coming soon)* | Matrix Chain Multiplication · Partition DP | 2 |
 
 ### Module Eight · Graph Algorithms and Shortest Paths
 
@@ -115,8 +124,8 @@ Build the adjacency list, then pick the traversal that matches the weights. Four
 | Ch | Folder | Topics | Boards |
 |---:|---|---|---:|
 | 23 | [`23_Graph_Traversals`](./23_Graph_Traversals) | Representation, BFS and DFS · Cycle Detection · Bipartite Check and Topological Sort | 3 |
-| 24 | [`24_Graph_Shortest_Paths`](./24_Graph_Shortest_Paths) | Dijkstra and 0-1 BFS · Bellman-Ford and Floyd-Warshall | 2 |
-| 25 | [`25_Graph_MST`](./25_Graph_MST) | DSU and Kruskal · Prim | 2 |
+| 24 | `24_Graph_Shortest_Paths` *(coming soon)* | Dijkstra and 0-1 BFS · Bellman-Ford and Floyd-Warshall | 2 |
+| 25 | `25_Graph_MST` *(coming soon)* | DSU and Kruskal · Prim | 2 |
 
 ### Module Nine · Tree DP, Backtracking and Capstone
 
@@ -124,10 +133,21 @@ DP on a rooted tree, search with undo, and the two pointer patterns. The last ch
 
 | Ch | Folder | Topics | Boards |
 |---:|---|---|---:|
-| 26 | [`26_Tree_DP`](./26_Tree_DP) | Subtree DP · Tree Diameter | 2 |
-| 27 | [`27_Backtracking`](./27_Backtracking) | Subsets and Permutations · N-Queens · Word Search and Rat in a Maze | 3 |
-| 28 | [`28_Window_Two_Pointers`](./28_Window_Two_Pointers) | Sliding Window · Two Pointers | 2 |
+| 26 | `26_Tree_DP` *(coming soon)* | Subtree DP · Tree Diameter | 2 |
+| 27 | `27_Backtracking` *(coming soon)* | Subsets and Permutations · N-Queens · Word Search and Rat in a Maze | 3 |
+| 28 | `28_Window_Two_Pointers` *(coming soon)* | Sliding Window · Two Pointers | 2 |
 
 ---
 
+## Resources
 
+| What | Where |
+|---|---|
+| Course handbook | [`Handbook/DSA301_Handbook.pdf`](./Handbook/DSA301_Handbook.pdf) |
+| Notes and topic PDFs | [`Notes/`](./Notes) |
+| Tree animations | [`Visualizations/Trees/index.html`](./Visualizations/Trees/index.html) |
+| Graph lab | [`Visualizations/Graphs/Graph_Lab.html`](./Visualizations/Graphs/Graph_Lab.html) |
+| Homework | [`Practice/Homework.md`](./Practice/Homework.md) |
+| CSES Sorting and Searching | [`Practice/CSES/Sorting_and_Searching`](./Practice/CSES/Sorting_and_Searching) |
+
+HTML files run locally: download the repository and open them in a browser.

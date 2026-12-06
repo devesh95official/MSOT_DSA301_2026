@@ -1,0 +1,11 @@
+# Compiled binaries
+run
+a.out
+*.out
+*.exe
+*.o
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
