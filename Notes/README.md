@@ -38,7 +38,6 @@ Follow-up notes: [Binary_Trees_Part_II_Notes.pdf](./Trees/Binary_Trees_Part_II_N
 ## Greedy
 
 - [Greedy_Algorithms_Workbook.pdf](./Greedy/Greedy_Algorithms_Workbook.pdf)
-- [Greedy_Exchange_Argument.pdf](./Greedy/Greedy_Exchange_Argument.pdf)
 
 ## Graphs
 
